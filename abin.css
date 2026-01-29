@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins
+}
+
+body {
+    background: #020617;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    position: fixed;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(10px);
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #6366f1, #22d3ee);
+}
+
+.hero h1 {
+    font-size: 55px
+}
+
+button {
+    margin-top: 20px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.section {
+    padding: 100px;
+    text-align: center;
+}
+
+.gradient {
+    background: linear-gradient(135deg, #ec4899, #8b5cf6);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.box,
+.price {
+    padding: 40px;
+    background: #0f172a;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.box:hover,
+.price:hover {
+    transform: translateY(-10px);
+}
+
+.ai-section {
+    padding: 100px;
+    background: #020617;
+    text-align: center;
+}
+
+textarea {
+    width: 70%;
+    height: 100px;
+    border-radius: 15px;
+    padding: 15px;
+}
+
+pre {
+    background: #0f172a;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 15px;
+    white-space: pre-wrap;
+}
+
+footer {
+    padding: 40px;
+    text-align: center;
+    background: black;
+}
